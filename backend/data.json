@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Документация NestJS по MongoDB",
+    "content": "https://docs.nestjs.com/techniques/mongodb",
+    "tags": ["nestjs", "mongodb", "docs"],
+    "type": "link"
+  },
+  {
+    "title": "Документация по ValidationPipe",
+    "content": "https://docs.nestjs.com/techniques/validation",
+    "tags": ["nestjs", "validation", "docs"],
+    "type": "link"
+  },
+  {
+    "title": "Запуск NestJS в dev режиме",
+    "content": "npm run start:dev",
+    "tags": ["nestjs", "npm", "dev", "backend"],
+    "type": "command"
+  },
+  {
+    "title": "Очистить кеш npm",
+    "content": "npm cache clean --force",
+    "tags": ["npm", "nodejs", "debug", "command"],
+    "type": "command"
+  },
+  {
+    "title": "Проверка валидности ObjectId",
+    "content": "if (!isValidObjectId(id)) { throw new BadRequestException('Invalid Id'); }",
+    "tags": ["mongodb", "mongoose", "objectid", "validation"],
+    "type": "command"
+  },
+  {
+    "title": "Mongoose text index",
+    "content": "SnippetSchema.index({ title: 'text', content: 'text' });",
+    "tags": ["mongoose", "mongodb", "search", "index"],
+    "type": "command"
+  },
+  {
+    "title": "Подключение MongoDB в NestJS",
+    "content": "Использовать MongooseModule.forRoot(process.env.MONGO_URI) в AppModule и ConfigModule.forRoot() для env-переменных.",
+    "tags": ["nestjs", "mongodb", "mongoose", "backend"],
+    "type": "note"
+  },
+  {
+    "title": "Почему не работает ValidationPipe",
+    "content": "Проверить, подключен ли app.useGlobalPipes(new ValidationPipe({ transform: true, whitelist: true })) в main.ts и установлены ли class-validator и class-transformer.",
+    "tags": ["nestjs", "validation", "dto", "backend"],
+    "type": "note"
+  },
+  {
+    "title": "Поиск по тегам в MongoDB",
+    "content": "Для поиска по нескольким тегам можно использовать filter.tags = { $in: tags }.",
+    "tags": ["mongodb", "tags", "filter", "search"],
+    "type": "note"
+  },
+  {
+    "title": "Пагинация в Mongoose",
+    "content": "const skip = (page - 1) * limit; return this.snippetModel.find().skip(skip).limit(limit).lean().exec();",
+    "tags": ["mongoose", "pagination", "mongodb", "backend"],
+    "type": "note"
+  },
+  {
+    "title": "NestJS Controllers",
+    "content": "https://docs.nestjs.com/controllers",
+    "tags": ["nestjs", "controllers", "docs"],
+    "type": "link"
+  },
+  {
+    "title": "Создание CRUD ресурса через CLI",
+    "content": "nest g resource snippet",
+    "tags": ["nestjs", "cli", "crud", "scaffold"],
+    "type": "command"
+  },
+  {
+    "title": "DTO для query параметров",
+    "content": "Для page, limit, keySubStr и tags лучше использовать отдельный Query DTO с class-validator и class-transformer.",
+    "tags": ["nestjs", "dto", "query", "validation"],
+    "type": "note"
+  },
+  {
+    "title": "Подключение CORS в NestJS",
+    "content": "app.enableCors({ origin: 'http://localhost:3000', credentials: true });",
+    "tags": ["nestjs", "cors", "backend", "security"],
+    "type": "command"
+  },
+  {
+    "title": "Документация class-validator",
+    "content": "https://github.com/typestack/class-validator",
+    "tags": ["validation", "typescript", "docs"],
+    "type": "link"
+  }
+]
